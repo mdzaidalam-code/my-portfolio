@@ -11,7 +11,7 @@ const statusStyles = {
 
 export default function Projects() {
     return(
-        <section id='projects' className='px-6 py-24'>
+        <section id='projects' className='px-6 py-24 border-b border-line'>
             <div className='mx-auto max-w-6xl`'>
                 <h2 className='text-3xl font-semibold text-emerald-400 font-mono' >
                     03.<span className='text-white'> Projects</span>

@@ -3,7 +3,7 @@ import { education } from "../data/portfolio";
 
 export default function Education(){
     return(
-    <section id="education" className="px-6 py-24 ">
+    <section id="education" className="px-6 py-24 border-b border-line">
         <div className="mx-auto max-w-6xl">
                 <h2 className='text-3xl font-semibold text-emerald-400 font-mono' >
                     04.<span className='text-white'> Education</span>

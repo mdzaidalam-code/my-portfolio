@@ -1,5 +1,7 @@
 import About from "./components/About";
+import Contact from "./components/Contact";
 import Education from "./components/Education";
+import Footer from "./components/Footer";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Projects from "./components/Projects";
@@ -19,15 +21,8 @@ export default function App() {
         <Skills/>
         <Projects/>
         <Education/>
-        {placeholder.map((s) => (
-          <section
-            key={s.id}
-            id={s.id}
-            className="flex min-h-[33vh] items-center justify-center border-b border-line"
-          >
-            <h2 className="text-3xl font-semibold text-slate-500">{s.title}</h2>
-          </section>
-        ))}
+        <Contact/>
+        <Footer/>
       </main>
     </>
   );

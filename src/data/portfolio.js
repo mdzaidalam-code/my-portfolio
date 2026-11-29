@@ -4,7 +4,7 @@ export const profile = {
   tagline: "Building the future with code.",
   location: "Jamshedpur, Jharkhand, India",
   timezone: "IST (UTC+5:30)",
-  email: "dummy@example.com",               // DUMMY: replace
+  email: "mdzaidansari9123@gmail.com",               // DUMMY: replace
   linkedin: "https://linkedin.com/in/dummy-profile", // DUMMY: replace
   github: "https://github.com/mdzaidalam-code",
   resumeFile: "/resume.pdf",
@@ -70,5 +70,8 @@ export const education = {
 };
 
 export const contactForm = {
-  formspreeId: "your-form-id", // DUMMY: create a free Formspree form and paste its ID
+  formspreeId: "mjywzjng",
+  message:"I'm open to frontend and React internships. Send a message and I'll get back to you.",
+  sent_message : "Thanks! Your message was sent.",
+  failed_message :"Something went wrong. Please try again or email me directly."    
 };
