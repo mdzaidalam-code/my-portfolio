@@ -40,7 +40,7 @@ export default function Contact() {
     }
 
     const inputClass =
-        "w-full rounded-md border border-line bg-midnight-soft px-4 py-3 text-slate-100 placeholder-slate-600 outline-none transition focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/40 focus:ring-offset-2 focus:ring-offset-midnight";
+        "w-full rounded-md border border-line bg-midnight-soft px-4 py-3 text-slate-100 placeholder-slate-600 outline-none transition focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/40";
 
     return (
         <section id="contact" className="px-6 py-24 border-b border-line">

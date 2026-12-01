@@ -4,8 +4,8 @@ export const profile = {
   tagline: "Building the future with code.",
   location: "Jamshedpur, Jharkhand, India",
   timezone: "IST (UTC+5:30)",
-  email: "mdzaidansari9123@gmail.com",               // DUMMY: replace
-  linkedin: "https://linkedin.com/in/dummy-profile", // DUMMY: replace
+  email: "zaidansari8797@gmail.com",               
+  linkedin: "https://www.linkedin.com/in/md-zaid-alam-ansari-3a5a7138b", 
   github: "https://github.com/mdzaidalam-code",
   resumeFile: "/resume.pdf",
 };
@@ -37,7 +37,7 @@ export const projects = [
     summary: "A responsive portfolio showcasing my skills, projects, and contact information.",
     stack: ["React.js", "Tailwind CSS", "Lucide React"],
     features: ["Responsive design", "Reusable components", "Smooth scrolling", "Interactive UI"],
-    repo: "", // DUMMY: add repo URL, or leave empty to hide the link
+    repo: "", 
     demo: "",
   },
   {
@@ -65,7 +65,7 @@ export const projects = [
 export const education = {
   degree: "Bachelor of Technology (B.Tech), Computer Science and Engineering",
   semester: "7th Semester",
-  college: "Dummy College Name", // DUMMY: replace
+  college: "Jharkhand University of Technology",
   graduation: "2027",
 };
 

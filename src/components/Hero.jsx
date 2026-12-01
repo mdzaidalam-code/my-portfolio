@@ -49,7 +49,7 @@ export default function Hero() {
                 <div className='mt-10 flex items-center gap-5 text-slate-400 '>
                     <a href={profile.github} className='hover:text-emerald-500 hover:scale-150 hover:-rotate-25 transition-all duration-400'><FaGithub size={24} /></a>
                     <a href={profile.linkedin} className='hover:text-emerald-500 hover:scale-150 hover:-rotate-25 transition-all duration-400'><FaLinkedinIn size={24} /></a>
-                    <a href={profile.email} className='hover:text-emerald-500 hover:scale-150 hover:-rotate-25 transition-all duration-400'><Mail size={24} /></a>
+                    <a href={`mailto:${profile.email}`} className='hover:text-emerald-500 hover:scale-150 hover:-rotate-25 transition-all duration-400'><Mail size={24} /></a>
                 </div>
             </div>
         </section>
