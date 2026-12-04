@@ -29,6 +29,7 @@ const doc = new PDFDocument({
 
 doc.pipe(createWriteStream(outputPath));
 
+const cyan = "#34a3d3";
 const emerald = "#059669";
 const dark = "#172033";
 const muted = "#475569";
@@ -141,6 +142,7 @@ heading("Projects");
 projects
   .filter((project) =>
     project.name === "Personal Developer Portfolio" ||
+    project.name === "Food Delivery / Restaurant Web App"||
     project.name === "90 Days of Backend Development"
   )
   .forEach((project) => {
@@ -173,6 +175,16 @@ projects
         .fillColor(emerald)
         .text("GitHub Repository", {
           link: project.repo,
+          underline: true,
+        });
+    }
+    doc.moveDown(0.4);
+    if (project.demo) {
+      doc.font("Helvetica")
+        .fontSize(8)
+        .fillColor(cyan)
+        .text("Live Demo", {
+          link: project.demo,
           underline: true,
         });
     }
